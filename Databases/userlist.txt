@@ -1,2 +1,0 @@
-project url = https://hydutcwfgbqvdwnafnnd.supabase.co
-anon key = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh5ZHV0Y3dmZ2JxdmR3bmFmbm5kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzExNjczNjgsImV4cCI6MjA4Njc0MzM2OH0.NS-i6saKNlrHawbDtgPscllXoXVDLIIP4rjdfMEIbqY
